@@ -1,0 +1,470 @@
+$date
+     Nov 23, 2026       14:29:18
+$end
+
+$version
+ SystemC 3.0.2-Accellera --- Nov  5 2025 12:44:46
+$end
+
+$timescale
+     1 ns
+$end
+
+$scope module SystemC $end
+$var wire    1  aaaaa  PCLK       $end
+$var wire    1  aaaab  START       $end
+$var wire    1  aaaac  PSEL       $end
+$var wire    1  aaaad  PENABLE       $end
+$var wire   32  aaaae  PADDR [31:0]  $end
+$var wire    1  aaaaf  PWRITE       $end
+$var wire   32  aaaag  PWDATA [31:0]  $end
+$var wire    4  aaaah  PSTRB [3:0]  $end
+$var wire    1  aaaai  PREADY       $end
+$var wire   32  aaaaj  PRDATA [31:0]  $end
+$var wire    1  aaaak  PSLVERR       $end
+$var wire    1  aaaal  SLAVE0_SELECT       $end
+$var wire    1  aaaam  SLAVE1_SELECT       $end
+$var wire    1  aaaan  S0_READY       $end
+$var wire    1  aaaao  S1_READY       $end
+$var wire   32  aaaap  S0_RDATA [31:0]  $end
+$var wire   32  aaaaq  S1_RDATA [31:0]  $end
+$var wire    4  aaaar  TRANSACTION_ID [3:0]  $end
+$var wire    2  aaaas  PHASE [1:0]  $end
+$upscope $end
+$enddefinitions  $end
+
+$comment
+All initial values are dumped below at time 0 sec = 0 timescale units.
+$end
+
+$dumpvars
+1aaaaa
+0aaaab
+0aaaac
+0aaaad
+b0 aaaae
+0aaaaf
+b0 aaaag
+b1111 aaaah
+1aaaai
+b0 aaaaj
+0aaaak
+0aaaal
+0aaaam
+1aaaan
+1aaaao
+b0 aaaap
+b0 aaaaq
+b0 aaaar
+b0 aaaas
+$end
+
+#2
+1aaaab
+b100 aaaae
+1aaaaf
+b10010001101000101011001111000 aaaag
+b1 aaaar
+b1 aaaas
+
+#5
+0aaaaa
+
+#10
+1aaaaa
+1aaaac
+1aaaal
+
+#12
+0aaaab
+
+#15
+0aaaaa
+
+#20
+1aaaaa
+1aaaad
+0aaaai
+0aaaan
+
+#22
+b10 aaaas
+
+#25
+0aaaaa
+
+#30
+1aaaaa
+
+#35
+0aaaaa
+
+#40
+1aaaaa
+1aaaai
+1aaaan
+
+#42
+b11 aaaas
+
+#45
+0aaaaa
+
+#50
+1aaaaa
+0aaaac
+0aaaad
+0aaaal
+
+#52
+b0 aaaas
+
+#54
+1aaaab
+0aaaaf
+b0 aaaag
+b10 aaaar
+b1 aaaas
+
+#55
+0aaaaa
+
+#60
+1aaaaa
+1aaaac
+1aaaal
+
+#64
+0aaaab
+
+#65
+0aaaaa
+
+#70
+1aaaaa
+1aaaad
+0aaaai
+0aaaan
+
+#74
+b10 aaaas
+
+#75
+0aaaaa
+
+#80
+1aaaaa
+
+#85
+0aaaaa
+
+#90
+1aaaaa
+1aaaai
+b10010001101000101011001111000 aaaaj
+1aaaan
+b10010001101000101011001111000 aaaap
+
+#94
+b11 aaaas
+
+#95
+0aaaaa
+
+#100
+1aaaaa
+0aaaac
+0aaaad
+b0 aaaaj
+0aaaal
+b0 aaaap
+
+#104
+b0 aaaas
+
+#105
+0aaaaa
+
+#106
+1aaaab
+1aaaaf
+b10101010101110111100110011011101 aaaag
+b11 aaaah
+b11 aaaar
+b1 aaaas
+
+#110
+1aaaaa
+1aaaac
+1aaaal
+
+#115
+0aaaaa
+
+#116
+0aaaab
+
+#120
+1aaaaa
+1aaaad
+0aaaai
+0aaaan
+
+#125
+0aaaaa
+
+#126
+b10 aaaas
+
+#130
+1aaaaa
+
+#135
+0aaaaa
+
+#140
+1aaaaa
+1aaaai
+1aaaan
+
+#145
+0aaaaa
+
+#146
+b11 aaaas
+
+#150
+1aaaaa
+0aaaac
+0aaaad
+0aaaal
+
+#155
+0aaaaa
+
+#156
+b0 aaaas
+
+#158
+1aaaab
+0aaaaf
+b0 aaaag
+b1111 aaaah
+b100 aaaar
+b1 aaaas
+
+#160
+1aaaaa
+1aaaac
+1aaaal
+
+#165
+0aaaaa
+
+#168
+0aaaab
+
+#170
+1aaaaa
+1aaaad
+0aaaai
+0aaaan
+
+#175
+0aaaaa
+
+#178
+b10 aaaas
+
+#180
+1aaaaa
+
+#185
+0aaaaa
+
+#190
+1aaaaa
+1aaaai
+b10010001101001100110011011101 aaaaj
+1aaaan
+b10010001101001100110011011101 aaaap
+
+#195
+0aaaaa
+
+#198
+b11 aaaas
+
+#200
+1aaaaa
+0aaaac
+0aaaad
+b0 aaaaj
+0aaaal
+b0 aaaap
+
+#205
+0aaaaa
+
+#208
+b0 aaaas
+
+#210
+1aaaaa
+1aaaab
+1aaaac
+b1000000000100 aaaae
+1aaaaf
+b10101011110011011110111100000001 aaaag
+1aaaam
+b101 aaaar
+b1 aaaas
+
+#215
+0aaaaa
+
+#220
+1aaaaa
+0aaaab
+1aaaad
+0aaaai
+0aaaao
+
+#225
+0aaaaa
+
+#230
+1aaaaa
+b10 aaaas
+
+#235
+0aaaaa
+
+#240
+1aaaaa
+1aaaai
+1aaaao
+
+#245
+0aaaaa
+
+#250
+1aaaaa
+0aaaac
+0aaaad
+0aaaam
+b11 aaaas
+
+#255
+0aaaaa
+
+#260
+1aaaaa
+b0 aaaas
+
+#262
+1aaaab
+0aaaaf
+b0 aaaag
+b110 aaaar
+b1 aaaas
+
+#265
+0aaaaa
+
+#270
+1aaaaa
+1aaaac
+1aaaam
+
+#272
+0aaaab
+
+#275
+0aaaaa
+
+#280
+1aaaaa
+1aaaad
+0aaaai
+0aaaao
+
+#282
+b10 aaaas
+
+#285
+0aaaaa
+
+#290
+1aaaaa
+
+#295
+0aaaaa
+
+#300
+1aaaaa
+1aaaai
+b10101011110011011110111100000001 aaaaj
+1aaaao
+b10101011110011011110111100000001 aaaaq
+
+#302
+b11 aaaas
+
+#305
+0aaaaa
+
+#310
+1aaaaa
+0aaaac
+0aaaad
+b0 aaaaj
+0aaaam
+b0 aaaaq
+
+#312
+b0 aaaas
+
+#314
+1aaaab
+b101000000000000 aaaae
+b111 aaaar
+b1 aaaas
+
+#315
+0aaaaa
+
+#320
+1aaaaa
+1aaaac
+
+#324
+0aaaab
+
+#325
+0aaaaa
+
+#330
+1aaaaa
+1aaaad
+1aaaak
+
+#334
+b11 aaaas
+
+#335
+0aaaaa
+
+#340
+1aaaaa
+0aaaac
+0aaaad
+0aaaak
+
+#344
+b0 aaaas
+
+#345
+0aaaaa
+
+#346
