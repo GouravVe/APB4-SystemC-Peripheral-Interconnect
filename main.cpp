@@ -146,10 +146,8 @@ int sc_main(int argc, char* argv[])
 
         transaction_id = transaction_number;
 
-        // SETUP marker
         phase = 1;
 
-        // Prepare bus signals
         pwrite = write;
         paddr = address;
         pwdata = data;
@@ -274,7 +272,6 @@ int sc_main(int argc, char* argv[])
          << transaction_number << endl;
     cout << "====================================\n";
 
-    // Close GTKWave file
     sc_close_vcd_trace_file(trace_file);
 
     return 0;
